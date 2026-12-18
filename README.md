@@ -21,6 +21,7 @@ logicielle et les nouvelles technologies.
 <p align="center">
   <img src="./TismaBot.gif" width="100%" alt="TismaBot" />
 </p>
+
 ### Stack technique
 
 <p align="center">
